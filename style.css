@@ -8,16 +8,13 @@ body {
     margin: 0;
     padding: 0;
     color: #fff;
-    /* النص العام باللون الأبيض */
 }
 
-/* --- 1. شريط الشعار العلوي --- */
 /* --- 1. شريط الشعار العلوي --- */
 .site-header {
     background-color: rgba(11, 26, 48, 0.95);
     text-align: center;
-    padding: 5px 20px;
-    /* تم تقليل المسافة من الأعلى والأسفل بشكل كبير */
+    padding: 8px 20px;
     border-bottom: 2px solid #c5a059;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
     position: relative;
@@ -29,47 +26,41 @@ body {
 
 .header-logo {
     max-width: 100%;
-    width: 150px;
+    width: 180px;
     height: auto;
-    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.5));
+    filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.5));
     margin: 0;
 }
 
+/* قسم الترحيب */
 .hero-section {
     text-align: center;
     padding: 80px 20px 60px;
-    /* مساحة واسعة ليتنفس التصميم */
-    /* لا يوجد لون خلفية هنا لكي تظهر صورة العطور من خلفه */
 }
 
 /* تنسيق العبارة الترحيبية */
 .hero-slogan {
     color: #c5a059;
     font-size: 38px;
-    /* تكبير الخط ليكون بارزاً */
     font-weight: 800;
     margin: 0 0 20px 0;
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
-    /* ظل أسود قوي لضمان القراءة فوق الصورة */
 }
 
 /* تنسيق الوصف القصير */
 .hero-description {
     color: #ffffff;
-    /* لون أبيض ناصع */
     font-size: 18px;
     max-width: 650px;
     margin: 0 auto 40px auto;
     line-height: 1.8;
     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
-    /* ظل قوي للقراءة */
 }
 
 /* تنسيق زر تصفح التشكيلة */
 .hero-btn {
     display: inline-block;
     background: rgba(11, 26, 48, 0.6);
-    /* خلفية داكنة نصف شفافة للزر */
     color: #c5a059;
     border: 2px solid #c5a059;
     padding: 15px 40px;
@@ -80,7 +71,6 @@ body {
     font-family: 'Tajawal', sans-serif;
     transition: all 0.3s ease;
     backdrop-filter: blur(5px);
-    /* تأثير زجاجي خفيف للزر */
 }
 
 .hero-btn:hover {
@@ -89,15 +79,6 @@ body {
     border-color: transparent;
     box-shadow: 0 5px 20px rgba(197, 160, 89, 0.6);
     transform: translateY(-3px);
-}
-
-
-.header-logo {
-    max-width: 100%;
-    width: 350px;
-    height: auto;
-    filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.5));
-    /* ظل خفيف للشعار */
 }
 
 /* الحاوية الرئيسية */
@@ -111,11 +92,9 @@ body {
 .section-title {
     text-align: center;
     color: #c5a059;
-    /* لون ذهبي ليتناسب مع الخلفية الداكنة */
     font-size: 32px;
     margin-bottom: 40px;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
-    /* ظل للنص لإبرازه */
 }
 
 /* شبكة المنتجات */
@@ -128,16 +107,13 @@ body {
 /* بطاقة المنتج (تأثير الزجاج الفخم) */
 .product-card {
     background-color: rgba(11, 26, 48, 0.6);
-    /* لون أزرق داكن شفاف جداً */
     border: 1px solid rgba(197, 160, 89, 0.4);
-    /* إطار ذهبي شفاف */
     border-radius: 15px;
     padding: 20px;
     text-align: center;
     color: #fff;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(8px);
-    /* تأثير الزجاج */
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
@@ -145,7 +121,6 @@ body {
 .product-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 15px 40px rgba(197, 160, 89, 0.25);
-    /* توهج ذهبي خفيف */
     border-color: rgba(197, 160, 89, 0.8);
 }
 
@@ -165,19 +140,29 @@ body {
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
 }
 
+/* ضبط موضع الاسم ليتمركز بشكل طبيعي فوق القالب المفرغ */
 .perfume-name-overlay {
     position: absolute;
-    top: 71.5%;
+    bottom: 18%;
     left: 50%;
-    transform: translate(-50%, -50%);
-    color: #c5a059;
-    font-family: 'Tajawal', sans-serif;
-    font-size: 16px;
-    font-weight: 800;
-    width: 85%;
+    transform: translateX(-50%);
+    width: 68%;
+    background: transparent;
     text-align: center;
-    text-shadow: 1px 1px 3px #000;
-    letter-spacing: 1px;
+
+    /* تنسيق الخط واللون الذهبي البارز */
+    color: #936e26;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-shadow: 0.5px 0.5px 0.5px rgba(255, 255, 255, 0.85), -0.5px -0.5px 0.5px rgba(60, 35, 5, 0.5);
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+    z-index: 2;
 }
 
 .product-name {
@@ -208,7 +193,6 @@ body {
     border-radius: 6px;
     border: 1px solid rgba(197, 160, 89, 0.5);
     background-color: rgba(255, 255, 255, 0.85);
-    /* خلفية بيضاء شفافة للحقل */
     color: #0b1a30;
     font-family: 'Tajawal', sans-serif;
     font-size: 14px;
@@ -259,7 +243,7 @@ body {
     backdrop-filter: blur(10px);
 }
 
-/* --- تنسيق أيقونات التواصل الاجتماعي في التذييل --- */
+/* أيقونات التواصل الاجتماعي */
 .footer-socials {
     display: flex;
     justify-content: center;
@@ -272,9 +256,7 @@ body {
     width: 44px;
     height: 44px;
     background-color: rgba(255, 255, 255, 0.08);
-    /* زجاجي شفاف */
     border: 1px solid rgba(197, 160, 89, 0.4);
-    /* إطار ذهبي ناعم */
     border-radius: 50%;
     padding: 10px;
     box-sizing: border-box;
@@ -286,24 +268,170 @@ body {
     width: 100%;
     height: 100%;
     fill: #c5a059;
-    /* الأيقونات باللون الذهبي الملكي لشعارك */
     transition: fill 0.3s ease, transform 0.3s ease;
 }
 
-/* تأثير التمرير (Hover Effect) الفخم */
 .social-link:hover {
     transform: translateY(-5px);
-    /* ترتفع للأعلى قليلاً */
     background-color: #c5a059;
-    /* تصبح الخلفية ذهبية بالكامل */
     border-color: #c5a059;
     box-shadow: 0 5px 15px rgba(197, 160, 89, 0.4);
-    /* توهج ذهبي سفلي */
 }
 
 .social-link:hover svg {
     fill: #0b1a30;
-    /* يتحول لون الشعار للون الداكن ليتناسق مع الخلفية الذهبية */
     transform: scale(1.1);
-    /* تكبير الشعار الداخلي قليلاً */
+}
+
+/* تنسيق شريط البحث */
+.search-container {
+    max-width: 500px;
+    margin: 0 auto 35px auto;
+    padding: 0 10px;
+}
+
+#perfume-search {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Tajawal', sans-serif;
+    color: #fff;
+    background: rgba(11, 26, 48, 0.75);
+    border: 2px solid rgba(197, 160, 89, 0.6);
+    border-radius: 30px;
+    outline: none;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+#perfume-search::placeholder {
+    color: rgba(197, 160, 89, 0.7);
+}
+
+#perfume-search:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+    background: rgba(11, 26, 48, 0.95);
+}
+
+/* --- قسم عرض الافتتاح الخاص --- */
+.special-offer-section {
+    max-width: 850px;
+    margin: 0 auto 50px auto;
+    padding: 0 15px;
+}
+
+.offer-card {
+    background: radial-gradient(circle at top right, rgba(20, 45, 85, 0.9), rgba(11, 26, 48, 0.95));
+    border: 2px solid #c5a059;
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7), 0 0 20px rgba(197, 160, 89, 0.25);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.offer-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af37, #9b7418);
+    color: #0b1a30;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 6px 18px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(212, 175, 55, 0.4);
+}
+
+.offer-title {
+    color: #f7d788;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.offer-subtitle {
+    color: #f0f3f8;
+    font-size: 16px;
+    margin: 0 auto 25px auto;
+    max-width: 620px;
+    line-height: 1.6;
+}
+
+.offer-subtitle strong {
+    color: #c5a059;
+}
+
+/* تنسيق حقول الإدخال */
+.offer-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 25px auto;
+}
+
+.offer-row {
+    display: flex;
+    gap: 12px;
+}
+
+.offer-inputs input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(197, 160, 89, 0.5);
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #0b1a30;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.offer-inputs input:focus {
+    outline: none;
+    background-color: #fff;
+    border-color: #f7d788;
+    box-shadow: 0 0 10px rgba(197, 160, 89, 0.6);
+}
+
+/* زر إرسال عرض الباقة */
+.offer-whatsapp-btn {
+    background: linear-gradient(135deg, #d4af37, #aa7c11);
+    color: #0b1a30;
+    border: none;
+    padding: 15px 30px;
+    font-size: 17px;
+    font-weight: 800;
+    font-family: 'Tajawal', sans-serif;
+    border-radius: 35px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
+.offer-whatsapp-btn:hover {
+    background: linear-gradient(135deg, #f7df80, #c89518);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+}
+
+/* التجاوب مع شاشات الجوال */
+@media (max-width: 600px) {
+    .offer-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .offer-title {
+        font-size: 24px;
+    }
 }
