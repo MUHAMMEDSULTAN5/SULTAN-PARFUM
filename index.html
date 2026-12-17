@@ -14,6 +14,7 @@
 
     <header class="site-header">
         <img src="images/logo.webp" alt="شعار عطورات السلطان" class="header-logo" width="160" height="80">
+        <button type="button" id="lang-toggle" class="lang-btn" onclick="toggleLanguage()">TR</button>
     </header>
 
     <section class="hero-section">
@@ -22,7 +23,6 @@
             وتدوم طويلاً لترافقك في كل لحظاتك.</p>
         <a href="#products" class="hero-btn">تصفح التشكيلة</a>
     </section>
-
 
     <!-- قسم عرض الافتتاح الخاص -->
     <section class="special-offer-section">
@@ -52,1207 +52,1454 @@
     </section>
 
     <main class="container" id="products">
-        <h2 class="section-title">تشكيلتنا المميزة</h2>
 
         <!-- شريط البحث السريع -->
         <div class="search-container">
             <input type="text" id="perfume-search" placeholder="🔍 ابحث عن اسم العطر هنا..." onkeyup="filterPerfumes()">
         </div>
 
-
-
-        <!-- بطاقات المنتجات تبقى هنا كما هي -->
-
-        <div class="products-grid">
-            <!-- 22. نار كوتيك -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر نار كوتيك" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">نار كوتيك</div>
-                </div>
-                <h3 class="product-name">عطر نار كوتيك</h3>
-                <div class="form-group">
-                    <input type="text" id="address-22" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر نار كوتيك', '200 TL', 'address-22')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 46. سلفر سنت -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سلفر سنت" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">سلفر سنت</div>
-                </div>
-                <h3 class="product-name">عطر سلفر سنت</h3>
-                <div class="form-group">
-                    <input type="text" id="address-46" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سلفر سنت', '200 TL', 'address-46')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 52. غبار الذهب -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر غبار الذهب" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">غبار الذهب</div>
-                </div>
-                <h3 class="product-name">عطر غبار الذهب</h3>
-                <div class="form-group">
-                    <input type="text" id="address-52" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر غبار الذهب', '200 TL', 'address-52')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 53. كول وتر -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر كول وتر" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">كول وتر</div>
-                </div>
-                <h3 class="product-name">عطر كول وتر</h3>
-                <div class="form-group">
-                    <input type="text" id="address-53" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر كول وتر', '200 TL', 'address-53')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 54. اكواد جيو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر اكواد جيو" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">اكواد جيو</div>
-                </div>
-                <h3 class="product-name">عطر اكواد جيو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-54" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر اكواد جيو', '200 TL', 'address-54')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 1. تايغر بولغاري -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر تايغر بولغاري" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">تايغر بولغاري</div>
-                </div>
-                <h3 class="product-name">عطر تايغر بولغاري</h3>
-                <div class="form-group">
-                    <input type="text" id="address-1" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر تايغر بولغاري', '200 TL', 'address-1')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 2. بلاتنيوم ايغوست -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بلاتنيوم ايغوست" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">بلاتنيوم ايغوست</div>
-                </div>
-                <h3 class="product-name">عطر بلاتنيوم ايغوست</h3>
-                <div class="form-group">
-                    <input type="text" id="address-2" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بلاتنيوم ايغوست', '200 TL', 'address-2')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 3. غود اوف فاير -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر غود اوف فاير" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">غود اوف فاير</div>
-                </div>
-                <h3 class="product-name">عطر غود اوف فاير</h3>
-                <div class="form-group">
-                    <input type="text" id="address-3" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر غود اوف فاير', '200 TL', 'address-3')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 4. دولشي غابانا ذاوان -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر دولشي غابانا ذاوان" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">دولشي غابانا ذاوان</div>
-                </div>
-                <h3 class="product-name">عطر دولشي غابانا ذاوان</h3>
-                <div class="form-group">
-                    <input type="text" id="address-4" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر دولشي غابانا ذاوان', '200 TL', 'address-4')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 5. سوسبيرو ايربابورا -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سوسبيرو ايربابورا" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">سوسبيرو ايربابورا</div>
-                </div>
-                <h3 class="product-name">عطر سوسبيرو ايربابورا</h3>
-                <div class="form-group">
-                    <input type="text" id="address-5" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سوسبيرو ايربابورا', '200 TL', 'address-5')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 6. سوسبيرو فيبراتو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سوسبيرو فيبراتو" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">سوسبيرو فيبراتو</div>
-                </div>
-                <h3 class="product-name">عطر سوسبيرو فيبراتو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-6" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سوسبيرو فيبراتو', '200 TL', 'address-6')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 7. نيشان هيجفات -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر نيشان هيجفات" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">نيشان هيجفات</div>
-                </div>
-                <h3 class="product-name">عطر نيشان هيجفات</h3>
-                <div class="form-group">
-                    <input type="text" id="address-7" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر نيشان هيجفات', '200 TL', 'address-7')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 8. هالتن ديمارلي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر هالتن ديمارلي" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">هالتن ديمارلي</div>
-                </div>
-                <h3 class="product-name">عطر هالتن ديمارلي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-8" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر هالتن ديمارلي', '200 TL', 'address-8')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 9. بوس ذا سنت الكسير -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بوس ذا سنت الكسير" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">بوس ذا سنت الكسير</div>
-                </div>
-                <h3 class="product-name">عطر بوس ذا سنت الكسير</h3>
-                <div class="form-group">
-                    <input type="text" id="address-9" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بوس ذا سنت الكسير', '200 TL', 'address-9')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 10. انفكتوس فيكتوري -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر انفكتوس فيكتوري" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">انفكتوس فيكتوري</div>
-                </div>
-                <h3 class="product-name">عطر انفكتوس فيكتوري</h3>
-                <div class="form-group">
-                    <input type="text" id="address-10" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر انفكتوس فيكتوري', '200 TL', 'address-10')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 11. انفكتوس اونيكس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر انفكتوس اونيكس" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">انفكتوس اونيكس</div>
-                </div>
-                <h3 class="product-name">عطر انفكتوس اونيكس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-11" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر انفكتوس اونيكس', '200 TL', 'address-11')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 12. سلفر كريد -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سلفر كريد" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">سلفر كريد</div>
-                </div>
-                <h3 class="product-name">عطر سلفر كريد</h3>
-                <div class="form-group">
-                    <input type="text" id="address-12" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سلفر كريد', '200 TL', 'address-12')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 13. روج بكارات -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر روج بكارات" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">روج بكارات</div>
-                </div>
-                <h3 class="product-name">عطر روج بكارات</h3>
-                <div class="form-group">
-                    <input type="text" id="address-13" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر روج بكارات', '200 TL', 'address-13')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 14. ابرهيموفيتش زلاتان -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ابرهيموفيتش زلاتان" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">ابرهيموفيتش زلاتان</div>
-                </div>
-                <h3 class="product-name">عطر ابرهيموفيتش زلاتان</h3>
-                <div class="form-group">
-                    <input type="text" id="address-14" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ابرهيموفيتش زلاتان', '200 TL', 'address-14')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 15. الشهبندر -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر الشهبندر" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">الشهبندر</div>
-                </div>
-                <h3 class="product-name">عطر الشهبندر</h3>
-                <div class="form-group">
-                    <input type="text" id="address-15" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر الشهبندر', '200 TL', 'address-15')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 16. لاكوست بلاك -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست بلاك" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست بلاك</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست بلاك</h3>
-                <div class="form-group">
-                    <input type="text" id="address-16" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست بلاك', '200 TL', 'address-16')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 17. لاكوست بلانك -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست بلانك" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست بلانك</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست بلانك</h3>
-                <div class="form-group">
-                    <input type="text" id="address-17" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست بلانك', '200 TL', 'address-17')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 18. لاكوست 12/12 -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست 12/12" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست 12/12</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست 12/12</h3>
-                <div class="form-group">
-                    <input type="text" id="address-18" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست 12/12', '200 TL', 'address-18')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 19. لاكوست وايت -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست وايت" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست وايت</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست وايت</h3>
-                <div class="form-group">
-                    <input type="text" id="address-19" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست وايت', '200 TL', 'address-19')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 20. لاكوست ريد -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست ريد" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست ريد</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست ريد</h3>
-                <div class="form-group">
-                    <input type="text" id="address-20" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست ريد', '200 TL', 'address-20')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 21. لاكوست شالنج -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست شالنج" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست شالنج</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست شالنج</h3>
-                <div class="form-group">
-                    <input type="text" id="address-21" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست شالنج', '200 TL', 'address-21')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-
-
-            <!-- 23. توم فورد توباكو فانيليا -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر توم فورد توباكو فانيليا" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">توم فورد توباكو فانيليا</div>
-                </div>
-                <h3 class="product-name">عطر توم فورد توباكو فانيليا</h3>
-                <div class="form-group">
-                    <input type="text" id="address-23" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر توم فورد توباكو فانيليا', '200 TL', 'address-23')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 24. لاكوست اسنشال -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لاكوست اسنشال" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">لاكوست اسنشال</div>
-                </div>
-                <h3 class="product-name">عطر لاكوست اسنشال</h3>
-                <div class="form-group">
-                    <input type="text" id="address-24" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست اسنشال', '200 TL', 'address-24')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 25. كريد افنتوس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر كريد افنتوس" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">كريد افنتوس</div>
-                </div>
-                <h3 class="product-name">عطر كريد افنتوس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-25" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر كريد افنتوس', '200 TL', 'address-25')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 26. بربري هيرو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بربري هيرو" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">بربري هيرو</div>
-                </div>
-                <h3 class="product-name">عطر بربري هيرو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-26" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بربري هيرو', '200 TL', 'address-26')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 27. لامبرغيني -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لامبرغيني" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">لامبرغيني</div>
-                </div>
-                <h3 class="product-name">عطر لامبرغيني</h3>
-                <div class="form-group">
-                    <input type="text" id="address-27" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لامبرغيني', '200 TL', 'address-27')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 28. اكسنتو سوسبيرو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر اكسنتو سوسبيرو" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">اكسنتو سوسبيرو</div>
-                </div>
-                <h3 class="product-name">عطر اكسنتو سوسبيرو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-28" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر اكسنتو سوسبيرو', '200 TL', 'address-28')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 29. لومال -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لومال" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">لومال</div>
-                </div>
-                <h3 class="product-name">عطر لومال</h3>
-                <div class="form-group">
-                    <input type="text" id="address-29" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لومال', '200 TL', 'address-29')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 30. روما -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر روما" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">روما</div>
-                </div>
-                <h3 class="product-name">عطر روما</h3>
-                <div class="form-group">
-                    <input type="text" id="address-30" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر روما', '200 TL', 'address-30')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 31. فياغرا -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر فياغرا" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">فياغرا</div>
-                </div>
-                <h3 class="product-name">عطر فياغرا</h3>
-                <div class="form-group">
-                    <input type="text" id="address-31" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر فياغرا', '200 TL', 'address-31')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 32. تومي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر تومي" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">تومي</div>
-                </div>
-                <h3 class="product-name">عطر تومي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-32" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر تومي', '200 TL', 'address-32')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 33. زهرة الخليج -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر زهرة الخليج" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">زهرة الخليج</div>
-                </div>
-                <h3 class="product-name">عطر زهرة الخليج</h3>
-                <div class="form-group">
-                    <input type="text" id="address-33" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر زهرة الخليج', '200 TL', 'address-33')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 34. ون مان شو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ون مان شو" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">ون مان شو</div>
-                </div>
-                <h3 class="product-name">عطر ون مان شو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-34" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ون مان شو', '200 TL', 'address-34')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 35. سترونغر وذ يو انتسلي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سترونغر وذ يو انتسلي" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">سترونغر وذ يو انتسلي</div>
-                </div>
-                <h3 class="product-name">عطر سترونغر وذ يو انتسلي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-35" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سترونغر وذ يو انتسلي', '200 TL', 'address-35')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 36. بربريس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بربريس" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">بربريس</div>
-                </div>
-                <h3 class="product-name">عطر بربريس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-36" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بربريس', '200 TL', 'address-36')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 37. فوياج -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر فوياج" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">فوياج</div>
-                </div>
-                <h3 class="product-name">عطر فوياج</h3>
-                <div class="form-group">
-                    <input type="text" id="address-37" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر فوياج', '200 TL', 'address-37')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 38. ايروس فرازتشي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ايروس فرازتشي" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">ايروس فرازتشي</div>
-                </div>
-                <h3 class="product-name">عطر ايروس فرازتشي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-38" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ايروس فرازتشي', '200 TL', 'address-38')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 39. اترنتي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر اترنتي" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">اترنتي</div>
-                </div>
-                <h3 class="product-name">عطر اترنتي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-39" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر اترنتي', '200 TL', 'address-39')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 40. كينزو اخضر -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر كينزو اخضر" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">كينزو اخضر</div>
-                </div>
-                <h3 class="product-name">عطر كينزو اخضر</h3>
-                <div class="form-group">
-                    <input type="text" id="address-40" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر كينزو اخضر', '200 TL', 'address-40')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 41. ازارو كروم -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ازارو كروم" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">ازارو كروم</div>
-                </div>
-                <h3 class="product-name">عطر ازارو كروم</h3>
-                <div class="form-group">
-                    <input type="text" id="address-41" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ازارو كروم', '200 TL', 'address-41')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 42. هوغو اكسنريم -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر هوغو اكسنريم" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">هوغو اكسنريم</div>
-                </div>
-                <h3 class="product-name">عطر هوغو اكسنريم</h3>
-                <div class="form-group">
-                    <input type="text" id="address-42" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر هوغو اكسنريم', '200 TL', 'address-42')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 43. اديداس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر اديداس" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">اديداس</div>
-                </div>
-                <h3 class="product-name">عطر اديداس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-43" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر اديداس', '200 TL', 'address-43')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 44. رويال بلو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر رويال بلو" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">رويال بلو</div>
-                </div>
-                <h3 class="product-name">عطر رويال بلو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-44" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر رويال بلو', '200 TL', 'address-44')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 45. سكي ون -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سكي ون" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">سكي ون</div>
-                </div>
-                <h3 class="product-name">عطر سكي ون</h3>
-                <div class="form-group">
-                    <input type="text" id="address-45" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سكي ون', '200 TL', 'address-45')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-
-
-            <!-- 47. دنهيل ديزاير -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر دنهيل ديزاير" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">دنهيل ديزاير</div>
-                </div>
-                <h3 class="product-name">عطر دنهيل ديزاير</h3>
-                <div class="form-group">
-                    <input type="text" id="address-47" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر دنهيل ديزاير', '200 TL', 'address-47')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 48. فرنكوفيري -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر فرنكوفيري" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">فرنكوفيري</div>
-                </div>
-                <h3 class="product-name">عطر فرنكوفيري</h3>
-                <div class="form-group">
-                    <input type="text" id="address-48" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر فرنكوفيري', '200 TL', 'address-48')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 49. لابيدوس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لابيدوس" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">لابيدوس</div>
-                </div>
-                <h3 class="product-name">عطر لابيدوس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-49" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لابيدوس', '200 TL', 'address-49')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 50. سوفاج ديور -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سوفاج ديور" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">سوفاج ديور</div>
-                </div>
-                <h3 class="product-name">عطر سوفاج ديور</h3>
-                <div class="form-group">
-                    <input type="text" id="address-50" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سوفاج ديور', '200 TL', 'address-50')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 51. مون بلان لجند -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر مون بلان لجند" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">مون بلان لجند</div>
-                </div>
-                <h3 class="product-name">عطر مون بلان لجند</h3>
-                <div class="form-group">
-                    <input type="text" id="address-51" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر مون بلان لجند', '200 TL', 'address-51')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-
-
-            <!-- 55. بلاك اكس لكيزس -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بلاك اكس لكيزس" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">بلاك اكس لكيزس</div>
-                </div>
-                <h3 class="product-name">عطر بلاك اكس لكيزس</h3>
-                <div class="form-group">
-                    <input type="text" id="address-55" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بلاك اكس لكيزس', '200 TL', 'address-55')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 56. ماليزيا -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ماليزيا" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">ماليزيا</div>
-                </div>
-                <h3 class="product-name">عطر ماليزيا</h3>
-                <div class="form-group">
-                    <input type="text" id="address-56" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ماليزيا', '200 TL', 'address-56')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 57. اسكيب -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر اسكيب" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">اسكيب</div>
-                </div>
-                <h3 class="product-name">عطر اسكيب</h3>
-                <div class="form-group">
-                    <input type="text" id="address-57" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر اسكيب', '200 TL', 'address-57')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 58. بلوفورمان -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بلوفورمان" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">بلوفورمان</div>
-                </div>
-                <h3 class="product-name">عطر بلوفورمان</h3>
-                <div class="form-group">
-                    <input type="text" id="address-58" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بلوفورمان', '200 TL', 'address-58')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 59. بوس باتلد -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بوس باتلد" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">بوس باتلد</div>
-                </div>
-                <h3 class="product-name">عطر بوس باتلد</h3>
-                <div class="form-group">
-                    <input type="text" id="address-59" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بوس باتلد', '200 TL', 'address-59')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 60. BMW -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر BMW" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">BMW</div>
-                </div>
-                <h3 class="product-name">عطر BMW</h3>
-                <div class="form-group">
-                    <input type="text" id="address-60" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر BMW', '200 TL', 'address-60')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 61. VIP -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر VIP" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">VIP</div>
-                </div>
-                <h3 class="product-name">عطر VIP</h3>
-                <div class="form-group">
-                    <input type="text" id="address-61" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر VIP', '200 TL', 'address-61')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 62. سكليبشر -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سكليبشر" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">سكليبشر</div>
-                </div>
-                <h3 class="product-name">عطر سكليبشر</h3>
-                <div class="form-group">
-                    <input type="text" id="address-62" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سكليبشر', '200 TL', 'address-62')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 63. قاهر النساء -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر قاهر النساء" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">قاهر النساء</div>
-                </div>
-                <h3 class="product-name">عطر قاهر النساء</h3>
-                <div class="form-group">
-                    <input type="text" id="address-63" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر قاهر النساء', '200 TL', 'address-63')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 64. كارون -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر كارون" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">كارون</div>
-                </div>
-                <h3 class="product-name">عطر كارون</h3>
-                <div class="form-group">
-                    <input type="text" id="address-64" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر كارون', '200 TL', 'address-64')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 65. سيكار -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر سيكار" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">سيكار</div>
-                </div>
-                <h3 class="product-name">عطر سيكار</h3>
-                <div class="form-group">
-                    <input type="text" id="address-65" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر سيكار', '200 TL', 'address-65')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 66. باي جفنشي -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر باي جفنشي" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">باي جفنشي</div>
-                </div>
-                <h3 class="product-name">عطر باي جفنشي</h3>
-                <div class="form-group">
-                    <input type="text" id="address-66" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر باي جفنشي', '200 TL', 'address-66')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 67. نايت فلابت -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر نايت فلابت" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">نايت فلابت</div>
-                </div>
-                <h3 class="product-name">عطر نايت فلابت</h3>
-                <div class="form-group">
-                    <input type="text" id="address-67" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر نايت فلابت', '200 TL', 'address-67')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 68. ازارو وانتيد -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ازارو وانتيد" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">ازارو وانتيد</div>
-                </div>
-                <h3 class="product-name">عطر ازارو وانتيد</h3>
-                <div class="form-group">
-                    <input type="text" id="address-68" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ازارو وانتيد', '200 TL', 'address-68')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 69. دنهيل لندن -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر دنهيل لندن" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">دنهيل لندن</div>
-                </div>
-                <h3 class="product-name">عطر دنهيل لندن</h3>
-                <div class="form-group">
-                    <input type="text" id="address-69" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر دنهيل لندن', '200 TL', 'address-69')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 70. لوكي مان -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر لوكي مان" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">لوكي مان</div>
-                </div>
-                <h3 class="product-name">عطر لوكي مان</h3>
-                <div class="form-group">
-                    <input type="text" id="address-70" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر لوكي مان', '200 TL', 'address-70')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 71. شانيل بلو -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر شانيل بلو" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">شانيل بلو</div>
-                </div>
-                <h3 class="product-name">عطر شانيل بلو</h3>
-                <div class="form-group">
-                    <input type="text" id="address-71" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر شانيل بلو', '200 TL', 'address-71')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-            <!-- 72. ون مليون -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر ون مليون" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">ون مليون</div>
-                </div>
-                <h3 class="product-name">عطر ون مليون</h3>
-                <div class="form-group">
-                    <input type="text" id="address-72" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر ون مليون', '200 TL', 'address-72')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 73. بلوجينز -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر بلوجينز" class="label-bg" loading="lazy" decoding="async"
-                        width="300" height="300">
-                    <div class="perfume-name-overlay">بلوجينز</div>
-                </div>
-                <h3 class="product-name">عطر بلوجينز</h3>
-                <div class="form-group">
-                    <input type="text" id="address-73" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر بلوجينز', '200 TL', 'address-73')">
-                    طلب عبر واتساب
-                </button>
-            </div>
-
-            <!-- 74. دولشي غابانا -->
-            <div class="product-card">
-                <div class="product-label-container">
-                    <img src="images/template.webp" alt="عطر دولشي غابانا" class="label-bg" loading="lazy"
-                        decoding="async" width="300" height="300">
-                    <div class="perfume-name-overlay">دولشي غابانا</div>
-                </div>
-                <h3 class="product-name">عطر دولشي غابانا</h3>
-                <div class="form-group">
-                    <input type="text" id="address-74" placeholder="أدخل عنوان الاستلام هنا...">
-                </div>
-                <button class="whatsapp-btn" onclick="sendOrder('عطر دولشي غابانا', '200 TL', 'address-74')">
-                    طلب عبر واتساب
-                </button>
-            </div>
+        <!-- أزرار اختيار القسم (تبويبات) -->
+        <div class="category-cards-container">
+            <button type="button" class="cat-banner-card active" onclick="switchCategory('sultan', this)">
+                <div class="cat-banner-content">
+                    <span class="cat-icon">👑</span>
+                    <span class="cat-title">عطورات السلطان</span>
+                </div>
+            </button>
+
+            <button type="button" class="cat-banner-card" onclick="switchCategory('khaleeji', this)">
+                <div class="cat-banner-content">
+                    <span class="cat-icon">✨</span>
+                    <span class="cat-title">عطورات الخليجية</span>
+                </div>
+            </button>
         </div>
-    </main>
 
+        <!-- ================= 1. قسم عطورات السلطان ================= -->
+        <section id="section-sultan" class="perfume-tab-section active">
+            <div class="products-grid">
+                <!-- 22. نار كوتيك -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر نار كوتيك" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">نار كوتيك</div>
+                    </div>
+                    <h3 class="product-name">عطر نار كوتيك</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-22" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر نار كوتيك', '200 TL', 'address-22')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 46. سلفر سنت -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سلفر سنت" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سلفر سنت</div>
+                    </div>
+                    <h3 class="product-name">عطر سلفر سنت</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-46" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سلفر سنت', '200 TL', 'address-46')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 52. غبار الذهب -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر غبار الذهب" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">غبار الذهب</div>
+                    </div>
+                    <h3 class="product-name">عطر غبار الذهب</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-52" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر غبار الذهب', '200 TL', 'address-52')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 53. كول وتر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر كول وتر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">كول وتر</div>
+                    </div>
+                    <h3 class="product-name">عطر كول وتر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-53" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر كول وتر', '200 TL', 'address-53')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 54. اكواد جيو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر اكواد جيو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">اكواد جيو</div>
+                    </div>
+                    <h3 class="product-name">عطر اكواد جيو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-54" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر اكواد جيو', '200 TL', 'address-54')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 1. تايغر بولغاري -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر تايغر بولغاري" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">تايغر بولغاري</div>
+                    </div>
+                    <h3 class="product-name">عطر تايغر بولغاري</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-1" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر تايغر بولغاري', '200 TL', 'address-1')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 2. بلاتنيوم ايغوست -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بلاتنيوم ايغوست" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بلاتنيوم ايغوست</div>
+                    </div>
+                    <h3 class="product-name">عطر بلاتنيوم ايغوست</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-2" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بلاتنيوم ايغوست', '200 TL', 'address-2')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 3. غود اوف فاير -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر غود اوف فاير" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">غود اوف فاير</div>
+                    </div>
+                    <h3 class="product-name">عطر غود اوف فاير</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-3" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر غود اوف فاير', '200 TL', 'address-3')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 4. دولشي غابانا ذاوان -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر دولشي غابانا ذاوان" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">دولشي غابانا ذاوان</div>
+                    </div>
+                    <h3 class="product-name">عطر دولشي غابانا ذاوان</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-4" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر دولشي غابانا ذاوان', '200 TL', 'address-4')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 5. سوسبيرو ايربابورا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سوسبيرو ايربابورا" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سوسبيرو ايربابورا</div>
+                    </div>
+                    <h3 class="product-name">عطر سوسبيرو ايربابورا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-5" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سوسبيرو ايربابورا', '200 TL', 'address-5')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 6. سوسبيرو فيبراتو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سوسبيرو فيبراتو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سوسبيرو فيبراتو</div>
+                    </div>
+                    <h3 class="product-name">عطر سوسبيرو فيبراتو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-6" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سوسبيرو فيبراتو', '200 TL', 'address-6')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 7. نيشان هيجفات -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر نيشان هيجفات" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">نيشان هيجفات</div>
+                    </div>
+                    <h3 class="product-name">عطر نيشان هيجفات</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-7" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر نيشان هيجفات', '200 TL', 'address-7')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 8. هالتن ديمارلي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر هالتن ديمارلي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">هالتن ديمارلي</div>
+                    </div>
+                    <h3 class="product-name">عطر هالتن ديمارلي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-8" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر هالتن ديمارلي', '200 TL', 'address-8')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 9. بوس ذا سنت الكسير -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بوس ذا سنت الكسير" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بوس ذا سنت الكسير</div>
+                    </div>
+                    <h3 class="product-name">عطر بوس ذا سنت الكسير</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-9" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بوس ذا سنت الكسير', '200 TL', 'address-9')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 10. انفكتوس فيكتوري -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر انفكتوس فيكتوري" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">انفكتوس فيكتوري</div>
+                    </div>
+                    <h3 class="product-name">عطر انفكتوس فيكتوري</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-10" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر انفكتوس فيكتوري', '200 TL', 'address-10')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 11. انفكتوس اونيكس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر انفكتوس اونيكس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">انفكتوس اونيكس</div>
+                    </div>
+                    <h3 class="product-name">عطر انفكتوس اونيكس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-11" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر انفكتوس اونيكس', '200 TL', 'address-11')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 12. سلفر كريد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سلفر كريد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سلفر كريد</div>
+                    </div>
+                    <h3 class="product-name">عطر سلفر كريد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-12" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سلفر كريد', '200 TL', 'address-12')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 13. روج بكارات -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر روج بكارات" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">روج بكارات</div>
+                    </div>
+                    <h3 class="product-name">عطر روج بكارات</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-13" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر روج بكارات', '200 TL', 'address-13')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 14. ابرهيموفيتش زلاتان -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ابرهيموفيتش زلاتان" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ابرهيموفيتش زلاتان</div>
+                    </div>
+                    <h3 class="product-name">عطر ابرهيموفيتش زلاتان</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-14" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ابرهيموفيتش زلاتان', '200 TL', 'address-14')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 15. الشهبندر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر الشهبندر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">الشهبندر</div>
+                    </div>
+                    <h3 class="product-name">عطر الشهبندر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-15" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر الشهبندر', '200 TL', 'address-15')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 16. لاكوست بلاك -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست بلاك" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست بلاك</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست بلاك</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-16" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست بلاك', '200 TL', 'address-16')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 17. لاكوست بلانك -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست بلانك" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست بلانك</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست بلانك</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-17" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست بلانك', '200 TL', 'address-17')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 18. لاكوست 12/12 -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست 12/12" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست 12/12</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست 12/12</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-18" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست 12/12', '200 TL', 'address-18')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 19. لاكوست وايت -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست وايت" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست وايت</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست وايت</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-19" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست وايت', '200 TL', 'address-19')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 20. لاكوست ريد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست ريد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست ريد</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست ريد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-20" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست ريد', '200 TL', 'address-20')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 21. لاكوست شالنج -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست شالنج" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست شالنج</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست شالنج</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-21" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست شالنج', '200 TL', 'address-21')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 23. توم فورد توباكو فانيليا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر توم فورد توباكو فانيليا" class="label-bg"
+                            loading="lazy" decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">توم فورد توباكو فانيليا</div>
+                    </div>
+                    <h3 class="product-name">عطر توم فورد توباكو فانيليا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-23" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn"
+                        onclick="sendOrder('عطر توم فورد توباكو فانيليا', '200 TL', 'address-23')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 24. لاكوست اسنشال -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لاكوست اسنشال" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لاكوست اسنشال</div>
+                    </div>
+                    <h3 class="product-name">عطر لاكوست اسنشال</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-24" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لاكوست اسنشال', '200 TL', 'address-24')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 25. كريد افنتوس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر كريد افنتوس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">كريد افنتوس</div>
+                    </div>
+                    <h3 class="product-name">عطر كريد افنتوس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-25" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر كريد افنتوس', '200 TL', 'address-25')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 26. بربري هيرو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بربري هيرو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بربري هيرو</div>
+                    </div>
+                    <h3 class="product-name">عطر بربري هيرو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-26" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بربري هيرو', '200 TL', 'address-26')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 27. لامبرغيني -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لامبرغيني" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لامبرغيني</div>
+                    </div>
+                    <h3 class="product-name">عطر لامبرغيني</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-27" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لامبرغيني', '200 TL', 'address-27')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 28. اكسنتو سوسبيرو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر اكسنتو سوسبيرو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">اكسنتو سوسبيرو</div>
+                    </div>
+                    <h3 class="product-name">عطر اكسنتو سوسبيرو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-28" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر اكسنتو سوسبيرو', '200 TL', 'address-28')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 29. لومال -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لومال" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">لومال</div>
+                    </div>
+                    <h3 class="product-name">عطر لومال</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-29" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لومال', '200 TL', 'address-29')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 30. روما -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر روما" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">روما</div>
+                    </div>
+                    <h3 class="product-name">عطر روما</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-30" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر روما', '200 TL', 'address-30')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 31. فياغرا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر فياغرا" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">فياغرا</div>
+                    </div>
+                    <h3 class="product-name">عطر فياغرا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-31" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر فياغرا', '200 TL', 'address-31')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 32. تومي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر تومي" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">تومي</div>
+                    </div>
+                    <h3 class="product-name">عطر تومي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-32" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر تومي', '200 TL', 'address-32')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 33. زهرة الخليج -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر زهرة الخليج" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">زهرة الخليج</div>
+                    </div>
+                    <h3 class="product-name">عطر زهرة الخليج</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-33" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر زهرة الخليج', '200 TL', 'address-33')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 34. ون مان شو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ون مان شو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ون مان شو</div>
+                    </div>
+                    <h3 class="product-name">عطر ون مان شو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-34" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ون مان شو', '200 TL', 'address-34')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 35. سترونغر وذ يو انتسلي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سترونغر وذ يو انتسلي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سترونغر وذ يو انتسلي</div>
+                    </div>
+                    <h3 class="product-name">عطر سترونغر وذ يو انتسلي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-35" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn"
+                        onclick="sendOrder('عطر سترونغر وذ يو انتسلي', '200 TL', 'address-35')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 36. بربريس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بربريس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بربريس</div>
+                    </div>
+                    <h3 class="product-name">عطر بربريس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-36" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بربريس', '200 TL', 'address-36')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 37. فوياج -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر فوياج" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">فوياج</div>
+                    </div>
+                    <h3 class="product-name">عطر فوياج</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-37" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر فوياج', '200 TL', 'address-37')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 38. ايروس فرازتشي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ايروس فرازتشي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ايروس فرازتشي</div>
+                    </div>
+                    <h3 class="product-name">عطر ايروس فرازتشي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-38" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ايروس فرازتشي', '200 TL', 'address-38')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 39. اترنتي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر اترنتي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">اترنتي</div>
+                    </div>
+                    <h3 class="product-name">عطر اترنتي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-39" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر اترنتي', '200 TL', 'address-39')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 40. كينزو اخضر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر كينزو اخضر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">كينزو اخضر</div>
+                    </div>
+                    <h3 class="product-name">عطر كينزو اخضر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-40" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر كينزو اخضر', '200 TL', 'address-40')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 41. ازارو كروم -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ازارو كروم" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ازارو كروم</div>
+                    </div>
+                    <h3 class="product-name">عطر ازارو كروم</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-41" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ازارو كروم', '200 TL', 'address-41')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 42. هوغو اكسنريم -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر هوغو اكسنريم" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">هوغو اكسنريم</div>
+                    </div>
+                    <h3 class="product-name">عطر هوغو اكسنريم</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-42" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر هوغو اكسنريم', '200 TL', 'address-42')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 43. اديداس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر اديداس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">اديداس</div>
+                    </div>
+                    <h3 class="product-name">عطر اديداس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-43" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر اديداس', '200 TL', 'address-43')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 44. رويال بلو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر رويال بلو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">رويال بلو</div>
+                    </div>
+                    <h3 class="product-name">عطر رويال بلو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-44" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر رويال بلو', '200 TL', 'address-44')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 45. سكي ون -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سكي ون" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سكي ون</div>
+                    </div>
+                    <h3 class="product-name">عطر سكي ون</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-45" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سكي ون', '200 TL', 'address-45')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 47. دنهيل ديزاير -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر دنهيل ديزاير" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">دنهيل ديزاير</div>
+                    </div>
+                    <h3 class="product-name">عطر دنهيل ديزاير</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-47" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر دنهيل ديزاير', '200 TL', 'address-47')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 48. فرنكوفيري -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر فرنكوفيري" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">فرنكوفيري</div>
+                    </div>
+                    <h3 class="product-name">عطر فرنكوفيري</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-48" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر فرنكوفيري', '200 TL', 'address-48')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 49. لابيدوس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لابيدوس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لابيدوس</div>
+                    </div>
+                    <h3 class="product-name">عطر لابيدوس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-49" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لابيدوس', '200 TL', 'address-49')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 50. سوفاج ديور -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سوفاج ديور" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سوفاج ديور</div>
+                    </div>
+                    <h3 class="product-name">عطر سوفاج ديور</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-50" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سوفاج ديور', '200 TL', 'address-50')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 51. مون بلان لجند -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر مون بلان لجند" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">مون بلان لجند</div>
+                    </div>
+                    <h3 class="product-name">عطر مون بلان لجند</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-51" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر مون بلان لجند', '200 TL', 'address-51')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 55. بلاك اكس لكيزس -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بلاك اكس لكيزس" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بلاك اكس لكيزس</div>
+                    </div>
+                    <h3 class="product-name">عطر بلاك اكس لكيزس</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-55" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بلاك اكس لكيزس', '200 TL', 'address-55')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 56. ماليزيا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ماليزيا" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ماليزيا</div>
+                    </div>
+                    <h3 class="product-name">عطر ماليزيا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-56" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ماليزيا', '200 TL', 'address-56')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 57. اسكيب -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر اسكيب" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">اسكيب</div>
+                    </div>
+                    <h3 class="product-name">عطر اسكيب</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-57" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر اسكيب', '200 TL', 'address-57')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 58. بلوفورمان -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بلوفورمان" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بلوفورمان</div>
+                    </div>
+                    <h3 class="product-name">عطر بلوفورمان</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-58" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بلوفورمان', '200 TL', 'address-58')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 59. بوس باتلد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بوس باتلد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بوس باتلد</div>
+                    </div>
+                    <h3 class="product-name">عطر بوس باتلد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-59" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بوس باتلد', '200 TL', 'address-59')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 60. BMW -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر BMW" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">BMW</div>
+                    </div>
+                    <h3 class="product-name">عطر BMW</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-60" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر BMW', '200 TL', 'address-60')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 61. VIP -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر VIP" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">VIP</div>
+                    </div>
+                    <h3 class="product-name">عطر VIP</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-61" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر VIP', '200 TL', 'address-61')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 62. سكليبشر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سكليبشر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">سكليبشر</div>
+                    </div>
+                    <h3 class="product-name">عطر سكليبشر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-62" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سكليبشر', '200 TL', 'address-62')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 63. قاهر النساء -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر قاهر النساء" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">قاهر النساء</div>
+                    </div>
+                    <h3 class="product-name">عطر قاهر النساء</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-63" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر قاهر النساء', '200 TL', 'address-63')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 64. كارون -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر كارون" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">كارون</div>
+                    </div>
+                    <h3 class="product-name">عطر كارون</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-64" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر كارون', '200 TL', 'address-64')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 65. سيكار -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر سيكار" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">سيكار</div>
+                    </div>
+                    <h3 class="product-name">عطر سيكار</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-65" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر سيكار', '200 TL', 'address-65')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 66. باي جفنشي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر باي جفنشي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">باي جفنشي</div>
+                    </div>
+                    <h3 class="product-name">عطر باي جفنشي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-66" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر باي جفنشي', '200 TL', 'address-66')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 67. نايت فلابت -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر نايت فلابت" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">نايت فلابت</div>
+                    </div>
+                    <h3 class="product-name">عطر نايت فلابت</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-67" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر نايت فلابت', '200 TL', 'address-67')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 68. ازارو وانتيد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ازارو وانتيد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ازارو وانتيد</div>
+                    </div>
+                    <h3 class="product-name">عطر ازارو وانتيد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-68" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ازارو وانتيد', '200 TL', 'address-68')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 69. دنهيل لندن -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر دنهيل لندن" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">دنهيل لندن</div>
+                    </div>
+                    <h3 class="product-name">عطر دنهيل لندن</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-69" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر دنهيل لندن', '200 TL', 'address-69')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 70. لوكي مان -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر لوكي مان" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">لوكي مان</div>
+                    </div>
+                    <h3 class="product-name">عطر لوكي مان</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-70" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر لوكي مان', '200 TL', 'address-70')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 71. شانيل بلو -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر شانيل بلو" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">شانيل بلو</div>
+                    </div>
+                    <h3 class="product-name">عطر شانيل بلو</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-71" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر شانيل بلو', '200 TL', 'address-71')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 72. ون مليون -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر ون مليون" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">ون مليون</div>
+                    </div>
+                    <h3 class="product-name">عطر ون مليون</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-72" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر ون مليون', '200 TL', 'address-72')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 73. بلوجينز -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر بلوجينز" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">بلوجينز</div>
+                    </div>
+                    <h3 class="product-name">عطر بلوجينز</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-73" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر بلوجينز', '200 TL', 'address-73')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 74. دولشي غابانا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر دولشي غابانا" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">دولشي غابانا</div>
+                    </div>
+                    <h3 class="product-name">عطر دولشي غابانا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-74" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر دولشي غابانا', '200 TL', 'address-74')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 2. قسم عطورات الخليجية ================= -->
+        <section id="section-khaleeji" class="perfume-tab-section">
+            <div class="products-grid">
+                <!-- 1. شاهين غولد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر شاهين غولد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">شاهين غولد</div>
+                    </div>
+                    <h3 class="product-name">عطر شاهين غولد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-1" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر شاهين غولد', '200 TL', 'address-kh-1')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 2. القيم سيلفر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر القيم سيلفر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">القيم سيلفر</div>
+                    </div>
+                    <h3 class="product-name">عطر القيم سيلفر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-2" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر القيم سيلفر', '200 TL', 'address-kh-2')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 3. عود مود الكسير -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر عود مود الكسير" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">عود مود الكسير</div>
+                    </div>
+                    <h3 class="product-name">عطر عود مود الكسير</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-3" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر عود مود الكسير', '200 TL', 'address-kh-3')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 4. عود مود تذكر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر عود مود تذكر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">عود مود تذكر</div>
+                    </div>
+                    <h3 class="product-name">عطر عود مود تذكر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-4" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر عود مود تذكر', '200 TL', 'address-kh-4')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 5. خمرة قهوة -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر خمرة قهوة" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">خمرة قهوة</div>
+                    </div>
+                    <h3 class="product-name">عطر خمرة قهوة</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-5" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر خمرة قهوة', '200 TL', 'address-kh-5')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 6. خمرة لطافة -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر خمرة لطافة" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">خمرة لطافة</div>
+                    </div>
+                    <h3 class="product-name">عطر خمرة لطافة</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-6" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر خمرة لطافة', '200 TL', 'address-kh-6')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 7. فخر اللطافة اكستريت -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر فخر اللطافة اكستريت" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">فخر اللطافة اكستريت</div>
+                    </div>
+                    <h3 class="product-name">عطر فخر اللطافة اكستريت</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-7" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn"
+                        onclick="sendOrder('عطر فخر اللطافة اكستريت', '200 TL', 'address-kh-7')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 8. فخر اللطافة نسائي -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر فخر اللطافة نسائي" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">فخر اللطافة نسائي</div>
+                    </div>
+                    <h3 class="product-name">عطر فخر اللطافة نسائي</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-8" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر فخر اللطافة نسائي', '200 TL', 'address-kh-8')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 9. يارا زهري -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر يارا زهري" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">يارا زهري</div>
+                    </div>
+                    <h3 class="product-name">عطر يارا زهري</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-9" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر يارا زهري', '200 TL', 'address-kh-9')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 10. رائد غولد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر رائد غولد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">رائد غولد</div>
+                    </div>
+                    <h3 class="product-name">عطر رائد غولد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-10" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر رائد غولد', '200 TL', 'address-kh-10')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 11. رائد سيلفر -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر رائد سيلفر" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">رائد سيلفر</div>
+                    </div>
+                    <h3 class="product-name">عطر رائد سيلفر</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-11" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر رائد سيلفر', '200 TL', 'address-kh-11')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 12. هيا -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر هيا" class="label-bg" loading="lazy" decoding="async"
+                            width="300" height="300">
+                        <div class="perfume-name-overlay">هيا</div>
+                    </div>
+                    <h3 class="product-name">عطر هيا</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-12" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر هيا', '200 TL', 'address-kh-12')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 13. القائد -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر القائد" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">القائد</div>
+                    </div>
+                    <h3 class="product-name">عطر القائد</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-13" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر القائد', '200 TL', 'address-kh-13')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+
+                <!-- 14. أسد اسود -->
+                <div class="product-card">
+                    <div class="product-label-container">
+                        <img src="images/template.webp" alt="عطر أسد اسود" class="label-bg" loading="lazy"
+                            decoding="async" width="300" height="300">
+                        <div class="perfume-name-overlay">أسد اسود</div>
+                    </div>
+                    <h3 class="product-name">عطر أسد اسود</h3>
+                    <div class="form-group">
+                        <input type="text" id="address-kh-14" placeholder="أدخل عنوان الاستلام هنا...">
+                    </div>
+                    <button class="whatsapp-btn" onclick="sendOrder('عطر أسد اسود', '200 TL', 'address-kh-14')">
+                        طلب عبر واتساب
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     <footer class="site-footer">
         <div class="footer-socials">
-
             <a href="https://wa.me/905342168483" target="_blank" class="social-link" title="تواصل معنا عبر واتساب">
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path
@@ -1274,9 +1521,8 @@
                         d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.61 4.17.94 1.09 2.29 1.8 3.74 1.96v4.03c-1.72-.17-3.34-.9-4.57-2.13-.15-.15-.29-.3-.42-.46V13.5c0 2.91-1.31 5.61-3.66 7.11-2.42 1.58-5.63 1.81-8.25.61A8.257 8.257 0 0 1 1.1 13.7c-.5-3.32.91-6.64 3.66-8.52 1.77-1.21 3.89-1.74 6.01-1.49V7.9c-1.3-.43-2.75-.15-3.8.74-.96.81-1.46 2.05-1.33 3.29.13 1.23.86 2.32 1.94 2.9 1.11.61 2.49.56 3.55-.13.88-.57 1.41-1.54 1.41-2.58V.02z" />
                 </svg>
             </a>
-
         </div>
-        <p>جميع الحقوق محفوظة © لعطورات السلطان 2026</p>
+        <p>جميع الحقوق محفوظة © لعطورات السلطان 2026[cite: 2]</p>
     </footer>
 
     <script src="script.js"></script>
